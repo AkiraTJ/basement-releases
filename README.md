@@ -1,0 +1,24 @@
+# Basement releases
+
+Finished builds of Basement games, for Basement Client. There is no source code here.
+
+## Play Brawlment
+
+You need Windows 10 or 11 and Steam, open and signed in.
+
+1. **[Download Basement Client](https://github.com/AkiraTJ/basement-releases/releases/download/feed/Basement-Client.exe)** once and keep it somewhere you find it again, for example on your desktop.
+2. Open it and press **Install** (about 100 MB), then **Play**. Windows may say it does not know the program: More info, Run anyway. It says that about every small program nobody paid to have signed.
+3. In the game: **Online**. Host a private room and click your friend, or type your friend's room code and press Join. Pick a fighter, press Ready.
+
+The launcher keeps itself and the game up to date. Steam shows the game as "Spacewar", its test name for games in development.
+
+**If something goes wrong**
+
+- "Steam is not connected": open Steam, sign in, start the game again.
+- "You have different versions": both open Basement Client once, it brings in the newest one.
+- The game does not start: the gear in the launcher, then Check and repair.
+- An invite opens another game: close that one, start Brawlment first, then accept, or use the room code.
+
+The files under Releases with long names are parts of the games. Only the launcher can use them.
+
+Made by friends for friends, free, and not connected with any company. The games contain the Clay Engine runtime and Steam's steam_api64.dll. Those belong to their makers: do not take them apart or pass them on separately.
